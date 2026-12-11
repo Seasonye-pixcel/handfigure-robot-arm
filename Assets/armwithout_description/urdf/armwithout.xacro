@@ -1,0 +1,256 @@
+<?xml version="1.0" ?>
+<robot name="armwithout" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find armwithout_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find armwithout_description)/urdf/armwithout.trans" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="6.719973017294385e-18 0 1.61614412128448" rpy="0 0 0"/>
+    <mass value="1.32804354097541"/>
+    <inertia ixx="0.000660157728201494" iyy="0.000660157728201494" izz="0.00107575676955072" ixy="1.070930011337623e-18" iyz="-3.212790034012869e-18" ixz="1.440768665852425e-19"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm2_1">
+  <inertial>
+    <origin xyz="0.0070703878418408705 0.005929685310950025 0.021667187628055862" rpy="0 0 0"/>
+    <mass value="0.177150174737059"/>
+    <inertia ixx="8.7781962837763e-05" iyy="0.000108312970634739" izz="2.41347775006483e-05" ixy="-2.45496339996081e-06" iyz="-3.0593485177274e-06" ixz="-2.59462480876548e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.001426 -0.00707 -1.747717" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/arm2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.001426 -0.00707 -1.747717" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/arm2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="arm3_1">
+  <inertial>
+    <origin xyz="-0.009921488547407462 -0.007731963157495256 0.033592792961468554" rpy="0 0 0"/>
+    <mass value="0.416754457013549"/>
+    <inertia ixx="0.000283664679133322" iyy="0.000316587400888135" izz="0.000119059946988903" ixy="2.97267894472266e-06" iyz="1.62026563474687e-06" ixz="7.81322279685736e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.016868 -0.008891 -1.791009" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/arm3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.016868 -0.008891 -1.791009" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/arm3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="s_connect_rod1_1">
+  <inertial>
+    <origin xyz="-0.004036906715942416 -0.0005206264432444895 0.016392763656577714" rpy="0 0 0"/>
+    <mass value="0.00898729234993552"/>
+    <inertia ixx="1.17422446740956e-06" iyy="1.15636215024598e-06" izz="7.93728635114944e-08" ixy="2.5819876985563e-09" iyz="1.43473192699192e-08" ixz="1.49248911932801e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.010027 0.024707 -1.831337" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/s_connect_rod1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0.010027 0.024707 -1.831337" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/s_connect_rod1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="s_connect_rod2_1">
+  <inertial>
+    <origin xyz="-0.004053966550015664 -0.0005171194556515893 0.016521970563236232" rpy="0 0 0"/>
+    <mass value="0.0089209056016963"/>
+    <inertia ixx="1.16519420984007e-06" iyy="1.14713242574394e-06" izz="7.85250724458397e-08" ixy="1.33830022221561e-09" iyz="2.33209179475264e-08" ixz="1.47022880966202e-07"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.016117 -0.026935 -1.831337" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/s_connect_rod2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0.016117 -0.026935 -1.831337" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/s_connect_rod2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="R_claw__1">
+  <inertial>
+    <origin xyz="-0.0067830814428673815 -0.01441403427177265 0.02176728795196814" rpy="0 0 0"/>
+    <mass value="0.0867415404899957"/>
+    <inertia ixx="2.68736324742225e-05" iyy="2.31045993336898e-05" izz="5.95750145011354e-06" ixy="-4.08266457594508e-07" iyz="6.50585209367813e-06" ixz="2.09532365433134e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.024223 -0.025979 -1.864293" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/R_claw__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0.024223 -0.025979 -1.864293" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/R_claw__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="L_claw_1">
+  <inertial>
+    <origin xyz="-0.009531079044748602 0.005649112619147818 0.024593659560199654" rpy="0 0 0"/>
+    <mass value="0.0867415404899957"/>
+    <inertia ixx="2.66525519316274e-05" iyy="2.52718007827113e-05" izz="4.01138057840267e-06" ixy="2.50316520913957e-07" iyz="-2.48904739501635e-07" ixz="3.15515206102557e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.018134 0.025663 -1.864293" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/L_claw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0.018134 0.025663 -1.864293" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/L_claw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="ARM1_1">
+  <inertial>
+    <origin xyz="0.002001715015166458 -0.007315682326323773 0.0394832256686648" rpy="0 0 0"/>
+    <mass value="0.376718718286259"/>
+    <inertia ixx="0.000393409996575222" iyy="0.00041438298577412" izz="3.56913386155542e-05" ixy="-2.50781264023556e-06" iyz="-1.1997991051685e-06" ixz="-1.01754622128518e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.000803 -0.006807 -1.669364" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/ARM1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="0.000803 -0.006807 -1.669364" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/ARM1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="high_base_1">
+  <inertial>
+    <origin xyz="-0.000190534301965654 0.0015465137406569561 0.011123804022194372" rpy="0 0 0"/>
+    <mass value="0.689459292596746"/>
+    <inertia ixx="0.000339148141594858" iyy="0.000334544732627728" izz="0.000504481802142218" ixy="6.10115353286365e-07" iyz="-2.5682199314227e-05" ixz="3.16461818458073e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0 -0.0 -1.632764" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/high_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="steel_satin"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0 -0.0 -1.632764" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://armwithout_description/meshes/high_base_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 2" type="revolute">
+  <origin xyz="0.002229 0.000263 0.078353" rpy="0 0 0"/>
+  <parent link="ARM1_1"/>
+  <child link="arm2_1"/>
+  <axis xyz="0.1171 -0.99312 -0.0"/>
+  <limit upper="2.094395" lower="-2.094395" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 3" type="revolute">
+  <origin xyz="0.015442 0.001821 0.043292" rpy="0 0 0"/>
+  <parent link="arm2_1"/>
+  <child link="arm3_1"/>
+  <axis xyz="-0.1171 0.99312 -0.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 4" type="revolute">
+  <origin xyz="-0.026895 -0.033598 0.040328" rpy="0 0 0"/>
+  <parent link="arm3_1"/>
+  <child link="s_connect_rod1_1"/>
+  <axis xyz="0.98427 0.116056 0.133201"/>
+  <limit upper="0.785398" lower="0.0" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 7" type="revolute">
+  <origin xyz="-0.032985 0.018044 0.040328" rpy="0 0 0"/>
+  <parent link="arm3_1"/>
+  <child link="s_connect_rod2_1"/>
+  <axis xyz="0.98427 0.116056 0.133201"/>
+  <limit upper="0.0" lower="-0.785398" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 9" type="continuous">
+  <origin xyz="-0.008106 -0.000956 0.032956" rpy="0 0 0"/>
+  <parent link="s_connect_rod2_1"/>
+  <child link="R_claw__1"/>
+  <axis xyz="0.98427 0.116056 0.133201"/>
+</joint>
+
+<joint name="Revolute 11" type="continuous">
+  <origin xyz="-0.008107 -0.000956 0.032956" rpy="0 0 0"/>
+  <parent link="s_connect_rod1_1"/>
+  <child link="L_claw_1"/>
+  <axis xyz="0.98427 0.116056 0.133201"/>
+</joint>
+
+<joint name="Revolute 12" type="revolute">
+  <origin xyz="-0.000803 0.006807 0.0366" rpy="0 0 0"/>
+  <parent link="high_base_1"/>
+  <child link="ARM1_1"/>
+  <axis xyz="0.1171 -0.99312 -0.0"/>
+  <limit upper="1.570796" lower="-1.570796" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 13" type="continuous">
+  <origin xyz="0.0 0.0 1.632764" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="high_base_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+</robot>
